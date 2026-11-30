@@ -6772,7 +6772,7 @@ Flags = KeyItem
 Description = It's an package received from Looker, it looks important.
 #-------------------------------
 [PORTABLEHEALINGMCHN]
-Name =  P.H Machince
+Name =  P.H Machine
 NamePlural = P.H Machine
 Pocket = 8
 Price = 0
